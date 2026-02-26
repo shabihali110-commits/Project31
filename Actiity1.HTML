@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<h1>18+ Older form</form></h1>
+<script>
+function validateForm() {
+    var x = document.forms["myForm"]["fname"].value;
+    if (x == "") {
+        alert("It must be filled out")
+        return false;
+    }
+}
+</script>
+</head>
+<body>
+
+<form name="myForm" onsubmit="return validateForm()">
+    Name: <input type="text" name="fname">
+    <input type="submit" value="Submit">
+</form>
+
+<p id="i"></p>
+
+</head>
+<body>
+
+<form name="myForm" onsubmit="return validateForm()">
+    CNIC <input type="number" name="fname">
+    <input type="submit" value="Submit">
+</form>
+</head>
+<body>
+
+<form name="myForm" onsubmit="return validateForm()">
+    DOB: <input type="numbers" name="fname">
+    <input type="submit" value="Submit">
+</form>
+<h3>date of birth must be written in this pattern dd/mm/yy</h3>
+</head>
+
+
+</body>
+</html>
